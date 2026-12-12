@@ -1,0 +1,7 @@
+train: images/train
+val: images/val
+test:
+  - images/test_residential
+  - images/test_park
+names:
+  0: tree
